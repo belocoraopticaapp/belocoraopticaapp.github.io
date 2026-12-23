@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>belocoraopticaapp.github.io</title><meta name="theme-color" content="#f58220">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="manifest" href="manifest.json">
+<link rel="stylesheet" href="style.css?v=my04hqqi"><link rel="icon" href="jc-logo.png"><link rel="apple-touch-icon" href="jc-logo.png"></head><body>
+<div id="load"><div class="chart" aria-hidden="true">E<br><small>F P</small><br><small><small>T O Z</small></small></div><svg viewBox="0 0 200 80" aria-hidden="true"><g class="draw" fill="none" stroke="#f58220" stroke-width="5" stroke-linecap="round"><circle pathLength="1" cx="58" cy="42" r="30"></circle><circle pathLength="1" cx="142" cy="42" r="30"></circle><path pathLength="1" d="M88 36q12-12 24 0M28 36L4 22M172 36l24-14"></path></g><circle class="iris" cx="58" cy="42" r="10"></circle><circle class="iris" cx="142" cy="42" r="10"></circle></svg><img src="logo.png" alt="Belocora Optica"><p>Bringing your vision into focus…</p></div>
+<header><img src="logo.png" alt="BOECC logo"><b>Belocora <span>Optica</span></b><button id="who"></button></header>
+<nav></nav><main></main><div id="toast" role="status"></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
+<script src="config.js?v=my04hqqi"></script><script src="sysdata.js?v=my04hqqi"></script><script src="app.js?v=my04hqqi"></script>
+<script>(async function jcFresh(own,root){try{const base=new URL(root,location.href).href,r=await fetch(base+'jc-version.txt?t='+Date.now(),{cache:'no-store'});
+ if(!r.ok)return;const v=(await r.text()).trim(),key='jcv:'+base+location.pathname;if(v===own||localStorage.getItem(key)===v)return;localStorage.setItem(key,v);
+ if(navigator.serviceWorker)for(const g of await navigator.serviceWorker.getRegistrations())if(g.scope.startsWith(base))await g.update().catch(()=>{});
+ if(window.caches)for(const n of await caches.keys()){const c=await caches.open(n);for(const q of await c.keys())if(q.url.startsWith(base))await c.delete(q)}
+ await fetch(location.href,{cache:'reload'});location.reload()}catch(e){}})("my04hqqi","./")</script></body></html>
